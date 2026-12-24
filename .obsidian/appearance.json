@@ -3,5 +3,6 @@
   "baseFontSizeAction": false,
   "enabledCssSnippets": [
     "Htb_Notes"
-  ]
+  ],
+  "showRibbon": true
 }

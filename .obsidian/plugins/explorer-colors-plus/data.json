@@ -17,13 +17,13 @@
     },
     {
       "id": "green",
-      "name": "Green",
-      "value": "#30a46c"
+      "name": "Cian",
+      "value": "#7DCFFF"
     },
     {
       "id": "teal",
-      "name": "Teal",
-      "value": "#12a594"
+      "name": "Red",
+      "value": "#FF8585"
     },
     {
       "id": "blue",
@@ -1633,6 +1633,594 @@
     },
     {
       "path": "⚔️ CPTS/19. 🕷️ Web Attacks (IDOR, XXE, HTTP Verb)/3. XML External Entity (XXE) Injection/4. Exfiltración de datos a ciegas (Blind XXE).md",
+      "color": "yellow"
+    },
+    {
+      "path": "⚔️ CPTS/9. 🕳️ Pivoting and Tunneling/6. Extra - Ligolo-Ng",
+      "color": "orange"
+    },
+    {
+      "path": "⚔️ CPTS/9. 🕳️ Pivoting and Tunneling/6. Extra - Ligolo-Ng/Ligolo-ng para Pivoting (CPTS).md",
+      "color": "yellow"
+    },
+    {
+      "path": "⚔️ CPTS/23. Attacking enterprise networks",
+      "color": "red"
+    },
+    {
+      "path": "⚔️ CPTS/23. Attacking enterprise networks/Red map",
+      "color": "orange"
+    },
+    {
+      "path": "⚔️ CPTS/23. Attacking enterprise networks/Red map/Mapa de Red.canvas",
+      "color": "yellow"
+    },
+    {
+      "path": "⚔️ CPTS/24. Reporting",
+      "color": "red"
+    },
+    {
+      "path": "⚔️ CPTS/25. 📉 Buffer Overflow - Extra",
+      "color": "red"
+    },
+    {
+      "path": "⚔️ CPTS/25. 📉 Buffer Overflow - Extra/1. Extra - BoF",
+      "color": "orange"
+    },
+    {
+      "path": "⚔️ CPTS/25. 📉 Buffer Overflow - Extra/1. Extra - BoF/2. NASM Shell — Convertir Assembly en Opcodes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "⚔️ CPTS/25. 📉 Buffer Overflow - Extra/1. Extra - BoF/1. Buffer Overflow (BOF) — Inmunity y Mona.md",
+      "color": "yellow"
+    },
+    {
+      "path": "⚔️ CPTS/24. Reporting/Reporting",
+      "color": "orange"
+    },
+    {
+      "path": "⚔️ CPTS/24. Reporting/Reporting/1. Componentes de un informe.md",
+      "color": "yellow"
+    },
+    {
+      "path": "⚔️ CPTS/24. Reporting/Reporting/2. Cómo Redactar un Hallazgo.md",
+      "color": "yellow"
+    },
+    {
+      "path": "⚔️ CPTS/24. Reporting/Reporting/3. Consejos y trucos para la elaboración de informes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM",
+      "color": "#00ff04"
+    },
+    {
+      "path": "CPTS EXAM/Screenshots",
+      "color": "pink"
+    },
+    {
+      "path": "CPTS EXAM/Attack Chain",
+      "color": "pink"
+    },
+    {
+      "path": "CPTS EXAM/Hosts",
+      "color": "pink"
+    },
+    {
+      "path": "CPTS EXAM/Net Map",
+      "color": "pink"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local",
+      "color": "red"
+    },
+    {
+      "path": "CPTS EXAM/nmap",
+      "color": "pink"
+    },
+    {
+      "path": "CPTS EXAM/nmap/tricolor.local - 10.129.3.94.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/Notes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/blog.trilocor.local",
+      "color": "orange"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/dev.trilocor.local",
+      "color": "orange"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/jobs.trilocor.local",
+      "color": "orange"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/news.trilocor.local",
+      "color": "orange"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/nms.trilocor.local",
+      "color": "orange"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/selfservicestg.trilocor.local",
+      "color": "orange"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/shop.trilocor.local",
+      "color": "orange"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/blog.trilocor.local/Notes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/nms.trilocor.local/Notes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/selfservicestg.trilocor.local/Notes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/gogs-qa0001.trilocor.local",
+      "color": "orange"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/rocketchat.trilocor.local",
+      "color": "orange"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/rocketchat.trilocor.local/Notes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/Tricolor.local/gogs-qa0001.trilocor.local/Notes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/172.16.139.3",
+      "color": "red"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/172.16.139.35",
+      "color": "red"
+    },
+    {
+      "path": "CPTS EXAM/nmap/172.16.139.3 - DC01.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/nmap/172.16.139.35 - SRV01.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/172.16.139.35/Notes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/Attack Chain/Attack Chain.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/172.16.139.175",
+      "color": "red"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/172.16.139.175/Notes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "CPTS EXAM/Hosts/172.16.139.3/Notes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting",
+      "color": "purple"
+    },
+    {
+      "path": "📟 Bash Scripting/1. Fundamentos de Bash",
+      "color": "red"
+    },
+    {
+      "path": "📟 Bash Scripting/2. Estructuras de Control",
+      "color": "red"
+    },
+    {
+      "path": "📟 Bash Scripting/3. Manipulación de Cadenas y Datos",
+      "color": "red"
+    },
+    {
+      "path": "📟 Bash Scripting/4. Funciones y Modularidad",
+      "color": "red"
+    },
+    {
+      "path": "📟 Bash Scripting/5. Arsenal de Herramientas de Texto",
+      "color": "red"
+    },
+    {
+      "path": "📟 Bash Scripting/6. Gestión de Ficheros y Sistema",
+      "color": "red"
+    },
+    {
+      "path": "📟 Bash Scripting/7. Gestión de Procesos y Señales",
+      "color": "red"
+    },
+    {
+      "path": "📟 Bash Scripting/8. Scripting Avanzado",
+      "color": "red"
+    },
+    {
+      "path": "📟 Bash Scripting/9. Networking y Ciberseguridad con Bash",
+      "color": "red"
+    },
+    {
+      "path": "📟 Bash Scripting/1. Fundamentos de Bash/1. ¿Qué es Bash y por qué aprenderlo en ciberseguridad.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/1. Fundamentos de Bash/2. El intérprete, shebangs y permisos de ejecución.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/1. Fundamentos de Bash/3. Variables, tipos de datos y quoting.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/1. Fundamentos de Bash/4. Variables de entorno, variables especiales y argumentos posicionales.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/1. Fundamentos de Bash/5. Entrada y salida estándar, redirecciones y pipes.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/1. Fundamentos de Bash/6. Códigos de estado y operadores lógicos.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/2. Estructuras de Control/1. Condicionales con if, elif y else.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/2. Estructuras de Control/2. Test, doble corchete y expresiones condicionales.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/2. Estructuras de Control/3. Case statements y pattern matching.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/2. Estructuras de Control/4. Bucles for, while y until.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/2. Estructuras de Control/5. Control de bucles - break, continue y bucles infinitos.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/2. Estructuras de Control/6. Select y menús interactivos en terminal.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/3. Manipulación de Cadenas y Datos/1. Operaciones con cadenas en Bash puro.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/3. Manipulación de Cadenas y Datos/2. Expansiones de parámetros avanzadas.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/3. Manipulación de Cadenas y Datos/3. Arrays indexados y asociativos.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/3. Manipulación de Cadenas y Datos/4. Expresiones regulares en Bash.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/3. Manipulación de Cadenas y Datos/5. Aritmética y operaciones matemáticas.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/4. Funciones y Modularidad/1. Definición de funciones y paso de argumentos.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/4. Funciones y Modularidad/2. Return, valores de retorno y captura de salida.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/4. Funciones y Modularidad/3. Scope de variables (local vs global).md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/4. Funciones y Modularidad/4. Funciones recursivas y ejemplos prácticos.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/4. Funciones y Modularidad/5. Sourcing de scripts y creación de librerías propias.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/5. Arsenal de Herramientas de Texto/1. grep y egrep - búsqueda de patrones.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/5. Arsenal de Herramientas de Texto/2. sed - edición de flujo y transformaciones.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/5. Arsenal de Herramientas de Texto/3. awk - procesamiento de columnas y registros.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/5. Arsenal de Herramientas de Texto/4. cut, tr, sort, uniq y wc - la cadena de procesamiento.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/5. Arsenal de Herramientas de Texto/5. xargs y paralelismo desde terminal.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/5. Arsenal de Herramientas de Texto/6. jq y yq - procesamiento de JSON y YAML.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/6. Gestión de Ficheros y Sistema/1. Lectura y escritura de ficheros.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/6. Gestión de Ficheros y Sistema/2. Here documents y here strings.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/6. Gestión de Ficheros y Sistema/3. Ficheros temporales y traps para limpieza.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/6. Gestión de Ficheros y Sistema/4. Find y su integración con scripts.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/6. Gestión de Ficheros y Sistema/5. Gestión de permisos y ownership desde scripts.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/7. Gestión de Procesos y Señales/1. Ejecución en background, jobs y wait.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/7. Gestión de Procesos y Señales/2. Subshells y ejecución en contextos aislados.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/7. Gestión de Procesos y Señales/3. Señales, trap y manejo de interrupciones.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/7. Gestión de Procesos y Señales/4. Paralelismo - lanzar múltiples procesos controlados.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/8. Scripting Avanzado/1. Descriptores de fichero avanzados y redirecciones complejas.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/8. Scripting Avanzado/2. Coprocesses y comunicación entre procesos.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/8. Scripting Avanzado/3. Debugging de scripts - set -x, PS4 y técnicas de depuración.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/8. Scripting Avanzado/4. Optimización y buenas prácticas de rendimiento.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/8. Scripting Avanzado/5. Colores, formato de salida y barras de progreso.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/8. Scripting Avanzado/6. Getopts y parsing profesional de argumentos.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/9. Networking y Ciberseguridad con Bash/1. Conexiones de red con dev-tcp y dev-udp.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/9. Networking y Ciberseguridad con Bash/2. Peticiones HTTP con curl y wget desde scripts.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/9. Networking y Ciberseguridad con Bash/3. Enumeración de subdominios y DNS con Bash.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/9. Networking y Ciberseguridad con Bash/4. Fuerza bruta y diccionarios - contraseñas y directorios.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/9. Networking y Ciberseguridad con Bash/5. Reverse shells, bind shells y listeners en Bash.md",
+      "color": "yellow"
+    },
+    {
+      "path": "📟 Bash Scripting/9. Networking y Ciberseguridad con Bash/6. Exfiltración de datos y comunicación encubierta.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting",
+      "color": "purple"
+    },
+    {
+      "path": "🖥️ Windows Scripting/CMD",
+      "color": "orange"
+    },
+    {
+      "path": "🖥️ Windows Scripting/PowerShell",
+      "color": "orange"
+    },
+    {
+      "path": "🖥️ Windows Scripting/CMD/1. Fundamentos de CMD",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting/CMD/2. Estructuras de Control",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting/CMD/3. Cadenas y Datos",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting/CMD/4. Ficheros y Sistema",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting/CMD/5. Networking y Ciberseguridad",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting/PowerShell/1. Fundamentos de PowerShell",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting/PowerShell/2. Estructuras de Control",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting/PowerShell/3. Objetos, Cadenas y Datos",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting/PowerShell/4. Funciones y Modularidad",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting/PowerShell/5. Ficheros y Sistema",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting/PowerShell/6. Scripting Avanzado",
+      "color": "yellow"
+    },
+    {
+      "path": "🖥️ Windows Scripting/PowerShell/7. Networking y Ciberseguridad",
+      "color": "yellow"
+    },
+    {
+      "path": "🐧 Fundamentos de Linux",
+      "color": "purple"
+    },
+    {
+      "path": "🐧 Fundamentos de Linux/1. Introducción a Linux y su estructura.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🐧 Fundamentos de Linux/2. La terminal, la shell y el prompt.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🐧 Fundamentos de Linux/3. Navegación por el sistema de ficheros.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🐧 Fundamentos de Linux/4. Gestión de ficheros y directorios.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🐧 Fundamentos de Linux/5. Visualización y edición de ficheros.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🐧 Fundamentos de Linux/6. Usuarios, grupos y permisos.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🐧 Fundamentos de Linux/7. Gestión de procesos y señales.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🐧 Fundamentos de Linux/8. Paquetes y servicios (apt y systemctl).md",
+      "color": "yellow"
+    },
+    {
+      "path": "🐧 Fundamentos de Linux/9. Tareas programadas (cron, at y timers).md",
+      "color": "yellow"
+    },
+    {
+      "path": "🐧 Fundamentos de Linux/10. Red y conectividad básica.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows",
+      "color": "purple"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/CMD",
+      "color": "orange"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/PowerShell",
+      "color": "orange"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/PowerShell/1. Introducción a Windows desde PowerShell.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/PowerShell/2. Navegación por el sistema de ficheros.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/PowerShell/3. Gestión de ficheros y directorios.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/PowerShell/4. Procesos y servicios.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/PowerShell/5. Tareas programadas.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/PowerShell/6. Usuarios, grupos y permisos.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/PowerShell/7. Red y sistema.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/CMD/1. Introducción a la consola de Windows (CMD).md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/CMD/2. Navegación por el sistema de ficheros.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/CMD/3. Gestión de ficheros y directorios.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/CMD/4. Procesos y servicios.md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/CMD/5. Tareas programadas (schtasks).md",
+      "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/CMD/6. Usuarios, red y enumeración del sistema.md",
       "color": "yellow"
     }
   ],

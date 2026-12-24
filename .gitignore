@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────
+#  Ficheros que NO se suben al repositorio
+# ─────────────────────────────────────────────
+
+# Writeup privado del examen CPTS (y sus capturas)
+CPTS EXAM/
+
+# Plantilla de informe
+plantilla-informe-cpts-sysreptor.md
+
+# Imágenes (capturas pegadas desde Obsidian, etc.)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+
+# Excepción: imágenes necesarias en los apuntes (ACLs abuse)
+!Pasted image 20261102203647.png
+!Pasted image 20261102203658.png

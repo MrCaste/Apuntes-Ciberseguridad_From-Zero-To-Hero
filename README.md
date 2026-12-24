@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚔️ Apuntes CPTS — From Zero To Hero
+# ⚔️ Apuntes de Ciberseguridad — From Zero To Hero
 
 **Mis apuntes personales para la preparación de la _Certified Penetration Tester Specialist_ (HTB CPTS)**
 
@@ -29,8 +29,12 @@ Las notas están pensadas para abrirse con **[Obsidian](https://obsidian.md/)**,
 
 ```text
 .
-├── .obsidian/          # Configuración del vault
-└── ⚔️ CPTS/            # Apuntes organizados por módulo
+├── .obsidian/                  # Configuración del vault
+├── ⚔️ CPTS/                    # Apuntes organizados por módulo del path
+├── 🐧 Fundamentos de Linux/    # Bases del sistema operativo Linux
+├── 🪟 Fundamentos de Windows/  # Bases de Windows (PowerShell + CMD)
+├── 📟 Bash Scripting/          # Scripting en Bash orientado a pentesting
+└── 🖥️ Windows Scripting/       # Scripting en PowerShell y CMD
 ```
 
 ### Cómo usarlo
@@ -81,6 +85,50 @@ También puedes leer los archivos `.md` directamente desde GitHub.
 ### 📝 Cierre (PROXIMAMENTE)
 - [ ] Documentation & Reporting
 - [ ] Attacking Enterprise Networks
+
+---
+
+## 🧱 Fundamentos del sistema operativo
+
+Bases de cada SO orientadas a pentesting: moverte por la terminal, ficheros, usuarios y permisos, procesos, servicios, tareas programadas y red.
+
+### 🐧 Fundamentos de Linux
+Introducción y FHS · terminal, shell y prompt · navegación · ficheros y directorios · visualización y edición · usuarios, grupos y permisos · procesos y señales · paquetes y servicios · tareas programadas (cron) · red y conectividad.
+
+### 🪟 Fundamentos de Windows
+Dividido en dos intérpretes:
+
+| Carpeta | Contenido |
+|---|---|
+| **PowerShell** | Introducción a Windows · navegación · ficheros · procesos y servicios · tareas programadas · usuarios, grupos y permisos · red y sistema. |
+| **CMD** | Introducción a la consola · navegación · ficheros · procesos y servicios · tareas programadas (`schtasks`) · usuarios, red y enumeración. |
+
+---
+
+## 💻 Scripting
+
+Automatización y programación orientada a seguridad ofensiva/defensiva.
+
+### 📟 Bash Scripting
+| # | Módulo |
+|---|---|
+| 1 | Fundamentos de Bash |
+| 2 | Estructuras de Control |
+| 3 | Manipulación de Cadenas y Datos |
+| 4 | Funciones y Modularidad |
+| 5 | Arsenal de Herramientas de Texto |
+| 6 | Gestión de Ficheros y Sistema |
+| 7 | Gestión de Procesos y Señales |
+| 8 | Scripting Avanzado |
+| 9 | Networking y Ciberseguridad con Bash |
+
+### 🖥️ Windows Scripting
+Dividido en dos intérpretes:
+
+| Carpeta | Módulos |
+|---|---|
+| **PowerShell** | Fundamentos · Estructuras de Control · Objetos, Cadenas y Datos · Funciones y Modularidad · Ficheros y Sistema · Scripting Avanzado · Networking y Ciberseguridad. |
+| **CMD** | Fundamentos · Estructuras de Control · Cadenas y Datos · Ficheros y Sistema · Networking y Ciberseguridad. |
 
 ---
 

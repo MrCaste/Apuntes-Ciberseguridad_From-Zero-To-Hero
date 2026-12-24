@@ -13,15 +13,45 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "⚔️ CPTS/10. 🏢 Active Directory/7. ACLs/3. Tácticas de abuso de ACL — Active Directory.md",
-                "mode": "preview",
+                "file": "⚔️ CPTS/20. 🌐 Attacking Common Applications/2. Servlet Containers/2. Attacking Tomcat — Resumen.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3. Tácticas de abuso de ACL — Active Directory"
+              "title": "2. Attacking Tomcat — Resumen"
+            }
+          },
+          {
+            "id": "c542037cbdb4cd7b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "📟 Bash Scripting/1. Fundamentos de Bash/1. ¿Qué es Bash y por qué aprenderlo en ciberseguridad.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "1. ¿Qué es Bash y por qué aprenderlo en ciberseguridad"
+            }
+          },
+          {
+            "id": "a9c501f1bc310bb6",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Pasted image 20261102203647.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261102203647"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -83,7 +113,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 490.5
+    "width": 622.5
   },
   "right": {
     "id": "36b7f8d44fbc8563",
@@ -99,7 +129,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "⚔️ CPTS/10. 🏢 Active Directory/7. ACLs/3. Tácticas de abuso de ACL — Active Directory.md",
+                "file": "⚔️ CPTS/19. 🕷️ Web Attacks (IDOR, XXE, HTTP Verb)/1. HTTP Verb Tampering/3. Evasión de Filtros de Seguridad (Bypassing Security Filters).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,7 +204,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -187,46 +218,56 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "076369bf54ce0d4e",
+  "active": "a9c501f1bc310bb6",
   "lastOpenFiles": [
-    "⚔️ CPTS/10. 🏢 Active Directory/7. ACLs/2. Enumeración de ACL en Active Directory.md",
-    "⚔️ CPTS/10. 🏢 Active Directory/7. ACLs/3. Tácticas de abuso de ACL — Active Directory.md",
-    "⚔️ CPTS/10. 🏢 Active Directory/7. ACLs/4. DCSync.md",
-    "⚔️ CPTS/7. ⛓️‍💥 Passwords Attacks/6. Windows Lateral Movement Techniques/4. Pass-the-Certificate.md",
     "Pasted image 20261102203658.png",
+    "Pasted image 20261124201803.png",
+    "Pasted image 20261124201821.png",
+    "Pasted image 20261128134934.png",
     "Pasted image 20261102203647.png",
-    "⚔️ CPTS/10. 🏢 Active Directory/7. ACLs/1. Abuso de ACL en Active Directory (ACL Abuse).md",
-    "⚔️ CPTS/2. 🫆 Footprinting/1. Host Based Enumeration/5. SMTP (Simple Mail Transfer Protocol).md",
-    "⚔️ CPTS/8. 💻 Attacking Common Services/6. SMTP/2. Últimas vulnerabilidades de los servicios de correo electrónico.md",
-    "⚔️ CPTS/8. 💻 Attacking Common Services/6. SMTP/1. Atacando los servicios de correo electrónico.md",
-    "⚔️ CPTS/8. 💻 Attacking Common Services/3. SQL Databases/1. Attacking SQL Databases.md",
-    "⚔️ CPTS/10. 🏢 Active Directory/4. Spray Responsibly/1. Internal Password Spraying desde Linux.md",
-    "⚔️ CPTS/10. 🏢 Active Directory/3. Sighting In, Hunting For A User/2. Password Spraying - Creando una lista de usuarios objetivo.md",
-    "⚔️ CPTS/21. 🐧 Linux Privesc 🔓/3. Permissions-Based privesc/3. Grupos con privilegios.md",
-    "⚔️ CPTS/2. 🫆 Footprinting/1. Host Based Enumeration/8. MySQL.md",
-    "⚔️ CPTS/14. 🧩 SQLMap Essentials/3. Advanced SQLMap Usage/1. Bypassing Web Application Protections.md",
-    "⚔️ CPTS/14. 🧩 SQLMap Essentials/2. Database Enumeration/2. Advanced Database Enumeration.md",
-    "⚔️ CPTS/14. 🧩 SQLMap Essentials/1. Building Attacks/2. Attack Tuning.md",
-    "⚔️ CPTS/14. 🧩 SQLMap Essentials/2. Database Enumeration/1. Database Enumeration.md",
-    "⚔️ CPTS/2. 🫆 Footprinting/1. Host Based Enumeration/4. DNS (Domain Name System).md",
-    "⚔️ CPTS/14. 🧩 SQLMap Essentials/1. Building Attacks/1. Running SQLMap on an HTTP Request.md",
-    "⚔️ CPTS/21. 🐧 Linux Privesc 🔓/1. Information Gathering/2. Linux Privilege Escalation — Enumeración de servicios y componentes internos.md",
-    "⚔️ CPTS/21. 🐧 Linux Privesc 🔓/1. Information Gathering/1. Enumeración del Entorno — Linux Privilege Escalation.md",
-    "⚔️ CPTS/16. 📑 File Inclusion (LFI-RFI)/3. Automation/1. Escaneo automatizado de vulnerabilidades LFI.md",
-    "⚔️ CPTS/2. 🫆 Footprinting/1. Host Based Enumeration/7. SNMP.md",
-    "⚔️ CPTS/2. 🫆 Footprinting/1. Host Based Enumeration/6. Footprinting IMAP - POP3.md",
-    "⚔️ CPTS/2. 🫆 Footprinting/1. Host Based Enumeration/3. NFS (Network File System).md",
+    "🪟 Fundamentos de Windows/PowerShell/2. Navegación por el sistema de ficheros.md",
+    "🪟 Fundamentos de Windows/PowerShell/1. Introducción a Windows desde PowerShell.md",
+    "🐧 Fundamentos de Linux/3. Navegación por el sistema de ficheros.md",
+    "🐧 Fundamentos de Linux/2. La terminal, la shell y el prompt.md",
+    "🐧 Fundamentos de Linux/1. Introducción a Linux y su estructura.md",
     "README.md",
-    "⚔️ CPTS/2. 🫆 Footprinting/2. Remote Management Protocols",
-    "⚔️ CPTS/2. 🫆 Footprinting/1. Host Based Enumeration",
-    "⚔️ CPTS/2. 🫆 Footprinting",
-    "⚔️ CPTS/1. 👁️ Nmap & Network Enumeration/2. Bypass Security Measures",
-    "⚔️ CPTS/1. 👁️ Nmap & Network Enumeration/1. Host Enumeration",
-    "⚔️ CPTS/1. 👁️ Nmap & Network Enumeration",
-    "⚔️ CPTS/6. 💥 Metasploit Framework/3. Additional Features",
-    "⚔️ CPTS/6. 💥 Metasploit Framework/2. MSF Sessions",
-    "⚔️ CPTS/6. 💥 Metasploit Framework/1. MSF Components",
-    "⚔️ CPTS/6. 💥 Metasploit Framework",
+    "Sin título.md",
+    "🪟 Fundamentos de Windows/README.md",
+    "Fundamentos de Windows/README.md.tmp.20968.743dd78afc6d",
+    "🪟 Fundamentos de Windows/CMD/6. Usuarios, red y enumeración del sistema.md",
+    "🪟 Fundamentos de Windows/CMD/5. Tareas programadas (schtasks).md",
+    "Fundamentos de Windows/CMD/5. Tareas programadas (schtasks).md.tmp.20968.69001421cce5",
+    "🪟 Fundamentos de Windows/CMD/4. Procesos y servicios.md",
+    "Fundamentos de Windows/CMD/4. Procesos y servicios.md.tmp.20968.22542b41f410",
+    "🪟 Fundamentos de Windows/CMD/3. Gestión de ficheros y directorios.md",
+    "Fundamentos de Windows/CMD/3. Gestión de ficheros y directorios.md.tmp.20968.024c7b335f84",
+    "plantilla-informe-cpts-sysreptor.md",
+    "🪟 Fundamentos de Windows/CMD/2. Navegación por el sistema de ficheros.md",
+    "🪟 Fundamentos de Windows/CMD/1. Introducción a la consola de Windows (CMD).md",
+    "🪟 Fundamentos de Windows/CMD",
+    "🪟 Fundamentos de Windows/PowerShell/7. Red y sistema.md",
+    "🪟 Fundamentos de Windows/PowerShell/6. Usuarios, grupos y permisos.md",
+    "🪟 Fundamentos de Windows/PowerShell/5. Tareas programadas.md",
+    "🪟 Fundamentos de Windows/PowerShell/4. Procesos y servicios.md",
+    "🪟 Fundamentos de Windows/PowerShell/3. Gestión de ficheros y directorios.md",
+    "Fundamentos de Windows/PowerShell/3. Gestión de ficheros y directorios.md.tmp.20968.9f0ed5d990d5",
+    "📟 Bash Scripting/1. Fundamentos de Bash/1. ¿Qué es Bash y por qué aprenderlo en ciberseguridad.md",
+    "🪟 Fundamentos de Windows/PowerShell",
+    "🪟 Fundamentos de Windows",
+    "🐧 Fundamentos de Linux/README.md",
+    "🐧 Fundamentos de Linux/10. Red y conectividad básica.md",
+    "🐧 Fundamentos de Linux/9. Tareas programadas (cron, at y timers).md",
+    "🐧 Fundamentos de Linux/8. Paquetes y servicios (apt y systemctl).md",
+    "🐧 Fundamentos de Linux",
+    "🖥️ Windows Scripting/CMD/5. Networking y Ciberseguridad",
+    "CPTS EXAM/Screenshots/145-rce-prove.png",
+    "CPTS EXAM/Screenshots/144-upload-zip.png",
+    "CPTS EXAM/Screenshots/143-drupal-admin-panel.png",
+    "CPTS EXAM/Screenshots/142-updating-admin-fields.png",
+    "CPTS EXAM/Screenshots/141-drupal-install-database.png",
+    "CPTS EXAM/Screenshots/140-vault.yml-content.png",
+    "Pro Labs/Dante/Red Map/Net Map.canvas",
+    "⚔️ CPTS/23. Attacking enterprise networks/Red map/Mapa de Red.canvas",
     "Sin título.canvas"
   ]
 }
