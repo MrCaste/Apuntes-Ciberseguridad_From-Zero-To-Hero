@@ -2,8 +2,9 @@
 
 # ⚔️ Apuntes de Ciberseguridad — From Zero To Hero
 
-**Mis apuntes personales para la preparación de la _Certified Penetration Tester Specialist_ (HTB CPTS)**
+**Mis apuntes personales de ciberseguridad: fundamentos de sistemas, scripting y certificaciones ofensivas (HTB CPTS)**
 
+![Ciberseguridad](https://img.shields.io/badge/Ciberseguridad-Ofensiva-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 ![CPTS](https://img.shields.io/badge/HTB-CPTS-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 ![Obsidian](https://img.shields.io/badge/Notas-Obsidian-00E5FF?style=for-the-badge&logo=obsidian&logoColor=black)
 ![Estado](https://img.shields.io/badge/Estado-En%20progreso-00FF9C?style=for-the-badge)
@@ -15,7 +16,7 @@
 
 ## 📖 Sobre este repositorio
 
-Este repositorio recoge mis notas de estudio para la certificación **CPTS**, organizadas por módulos del _Penetration Tester Job Role Path_ de Hack The Box.
+Este repositorio recoge mis notas de **ciberseguridad** en general: desde los **fundamentos de los sistemas operativos** (Linux y Windows) y el **scripting** (Bash, PowerShell y CMD), hasta la preparación de **certificaciones ofensivas** de Hack The Box, empezando por la **CPTS** (_Certified Penetration Tester Specialist_).
 
 La idea es que sirva como **guía de consulta rápida** y como diario de aprendizaje: desde los conceptos básicos hasta la explotación de redes empresariales completas. Cada apunte está escrito con mis propias palabras, con comandos probados y la metodología que sigo en la práctica.
 
@@ -30,11 +31,11 @@ Las notas están pensadas para abrirse con **[Obsidian](https://obsidian.md/)**,
 ```text
 .
 ├── .obsidian/                  # Configuración del vault
-├── ⚔️ CPTS/                    # Apuntes organizados por módulo del path
 ├── 🐧 Fundamentos de Linux/    # Bases del sistema operativo Linux
 ├── 🪟 Fundamentos de Windows/  # Bases de Windows (PowerShell + CMD)
 ├── 📟 Bash Scripting/          # Scripting en Bash orientado a pentesting
-└── 🖥️ Windows Scripting/       # Scripting en PowerShell y CMD
+├── 🖥️ Windows Scripting/       # Scripting en PowerShell y CMD
+└── ⚔️ CPTS/                    # Certificación HTB CPTS (por módulos del path)
 ```
 
 ### Cómo usarlo
@@ -50,14 +51,18 @@ También puedes leer los archivos `.md` directamente desde GitHub.
 
 ---
 
-## 🧭 Contenido (módulos del path)
+## 🎓 Certificaciones
 
-### 🔰 Fundamentos
+### ⚔️ CPTS — Certified Penetration Tester Specialist
+
+Apuntes organizados por módulos del _Penetration Tester Job Role Path_ de Hack The Box.
+
+#### 🔰 Fundamentos
 - [ ] Network Enumeration with Nmap
 - [ ] Footprinting
 - [ ] Information Gathering – Web Edition
 
-### 💥 Explotación y post-explotación
+#### 💥 Explotación y post-explotación
 - [ ] File Transfers
 - [ ] Shells & Payloads
 - [ ] Using the Metasploit Framework
@@ -66,7 +71,7 @@ También puedes leer los archivos `.md` directamente desde GitHub.
 - [ ] Pivoting, Tunneling & Port Forwarding
 - [ ] Active Directory Enumeration & Attacks
 
-### 🌐 Ataques web
+#### 🌐 Ataques web
 - [ ] Attacking Web Applications with Ffuf
 - [ ] Login Brute Forcing
 - [ ] SQL Injection Fundamentals
@@ -78,11 +83,11 @@ También puedes leer los archivos `.md` directamente desde GitHub.
 - [ ] Web Attacks
 - [ ] Attacking Common Applications
 
-### 🔓 Escalada de privilegios
+#### 🔓 Escalada de privilegios
 - [ ] Linux Privilege Escalation
 - [ ] Windows Privilege Escalation
 
-### 📝 Cierre (PROXIMAMENTE)
+#### 📝 Cierre
 - [ ] Documentation & Reporting
 - [ ] Attacking Enterprise Networks
 
