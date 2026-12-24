@@ -10,9 +10,18 @@ Apuntes de los **fundamentos de Windows** orientados a ciberseguridad (HTB / CPT
 
 ```
 Fundamentos de Windows/
-├── PowerShell/   → el intérprete moderno (objetos .NET)
-└── CMD/          → la consola heredada (texto plano)
+├── 0. El sistema operativo por dentro…   → lección común (SO, rutas, hives, credenciales)
+├── PowerShell/                           → el intérprete moderno (objetos .NET)
+└── CMD/                                  → la consola heredada (texto plano)
 ```
+
+### 🧩 Común (sistema operativo)
+
+| # | Lección |
+|---|---|
+| 0 | El sistema operativo por dentro (rutas, hives y credenciales) |
+
+Explica el propio Windows —kernel/`lsass`, `System32` vs `SysWOW64`, el Registro y sus hives (**SAM**, **SYSTEM**, **SECURITY**, **SOFTWARE**) y los almacenes de credenciales (**DPAPI**, **Vault**, NTDS.dit)— con comandos válidos desde ambos intérpretes.
 
 ### 💠 PowerShell
 

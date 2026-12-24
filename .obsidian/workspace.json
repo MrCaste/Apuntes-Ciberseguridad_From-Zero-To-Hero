@@ -42,12 +42,17 @@
             "id": "a9c501f1bc310bb6",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Pasted image 20261102203647.png"
+                "file": "🪟 Fundamentos de Windows/0. El sistema operativo por dentro (rutas, hives y credenciales).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261102203647"
+              "icon": "lucide-file",
+              "title": "0. El sistema operativo por dentro (rutas, hives y credenciales)"
             }
           }
         ],
@@ -220,11 +225,17 @@
   },
   "active": "a9c501f1bc310bb6",
   "lastOpenFiles": [
+    "🪟 Fundamentos de Windows/README.md.tmp.20968.30793a9c37d0",
+    "🪟 Fundamentos de Windows/README.md.tmp.20968.e70c167f0e9d",
+    "Pasted image 20261102203647.png",
+    "🪟 Fundamentos de Windows/0. El sistema operativo por dentro (rutas, hives y credenciales).md.tmp.20968.1029df799fc2",
+    "🪟 Fundamentos de Windows/0. El sistema operativo por dentro (rutas, hives y credenciales).md.tmp.20968.facff224eca8",
+    "🪟 Fundamentos de Windows/0. El sistema operativo por dentro (rutas, hives y credenciales).md",
+    "🪟 Fundamentos de Windows/PowerShell/8. El sistema operativo por dentro (rutas, hives y credenciales).md",
     "Pasted image 20261102203658.png",
     "Pasted image 20261124201803.png",
     "Pasted image 20261124201821.png",
     "Pasted image 20261128134934.png",
-    "Pasted image 20261102203647.png",
     "🪟 Fundamentos de Windows/PowerShell/2. Navegación por el sistema de ficheros.md",
     "🪟 Fundamentos de Windows/PowerShell/1. Introducción a Windows desde PowerShell.md",
     "🐧 Fundamentos de Linux/3. Navegación por el sistema de ficheros.md",
@@ -253,19 +264,13 @@
     "Fundamentos de Windows/PowerShell/3. Gestión de ficheros y directorios.md.tmp.20968.9f0ed5d990d5",
     "📟 Bash Scripting/1. Fundamentos de Bash/1. ¿Qué es Bash y por qué aprenderlo en ciberseguridad.md",
     "🪟 Fundamentos de Windows/PowerShell",
-    "🪟 Fundamentos de Windows",
     "🐧 Fundamentos de Linux/README.md",
     "🐧 Fundamentos de Linux/10. Red y conectividad básica.md",
-    "🐧 Fundamentos de Linux/9. Tareas programadas (cron, at y timers).md",
-    "🐧 Fundamentos de Linux/8. Paquetes y servicios (apt y systemctl).md",
-    "🐧 Fundamentos de Linux",
-    "🖥️ Windows Scripting/CMD/5. Networking y Ciberseguridad",
     "CPTS EXAM/Screenshots/145-rce-prove.png",
     "CPTS EXAM/Screenshots/144-upload-zip.png",
     "CPTS EXAM/Screenshots/143-drupal-admin-panel.png",
     "CPTS EXAM/Screenshots/142-updating-admin-fields.png",
     "CPTS EXAM/Screenshots/141-drupal-install-database.png",
-    "CPTS EXAM/Screenshots/140-vault.yml-content.png",
     "Pro Labs/Dante/Red Map/Net Map.canvas",
     "⚔️ CPTS/23. Attacking enterprise networks/Red map/Mapa de Red.canvas",
     "Sin título.canvas"

@@ -2222,6 +2222,10 @@
     {
       "path": "🪟 Fundamentos de Windows/CMD/6. Usuarios, red y enumeración del sistema.md",
       "color": "yellow"
+    },
+    {
+      "path": "🪟 Fundamentos de Windows/0. El sistema operativo por dentro (rutas, hives y credenciales).md",
+      "color": "yellow"
     }
   ],
   "applyTo": "text",
