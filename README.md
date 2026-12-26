@@ -6,6 +6,7 @@
 
 ![Ciberseguridad](https://img.shields.io/badge/Ciberseguridad-Ofensiva-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 ![CPTS](https://img.shields.io/badge/HTB-CPTS-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+![CAPE](https://img.shields.io/badge/HTB-CAPE-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 ![Obsidian](https://img.shields.io/badge/Notas-Obsidian-00E5FF?style=for-the-badge&logo=obsidian&logoColor=black)
 ![Estado](https://img.shields.io/badge/Estado-En%20progreso-00FF9C?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Espa%C3%B1ol-00B8D4?style=for-the-badge)
@@ -16,7 +17,7 @@
 
 ## 📖 Sobre este repositorio
 
-Este repositorio recoge mis notas de **ciberseguridad** en general: desde los **fundamentos de los sistemas operativos** (Linux y Windows) y el **scripting** (Bash, PowerShell y CMD), hasta la preparación de **certificaciones ofensivas** de Hack The Box, empezando por la **CPTS** (_Certified Penetration Tester Specialist_).
+Este repositorio recoge mis notas de **ciberseguridad** en general: desde los **fundamentos de los sistemas operativos** (Linux y Windows) y el **scripting** (Bash, PowerShell y CMD), hasta la preparación de **certificaciones ofensivas** de Hack The Box: la **CPTS** (_Certified Penetration Tester Specialist_) y la **CAPE** (_Certified Active Directory Pentesting Expert_).
 
 La idea es que sirva como **guía de consulta rápida** y como diario de aprendizaje: desde los conceptos básicos hasta la explotación de redes empresariales completas. Cada apunte está escrito con mis propias palabras, con comandos probados y la metodología que sigo en la práctica.
 
@@ -30,12 +31,13 @@ Las notas están pensadas para abrirse con **[Obsidian](https://obsidian.md/)**,
 
 ```text
 .
-├── .obsidian/                  # Configuración del vault
-├── 🐧 Fundamentos de Linux/    # Bases del sistema operativo Linux
-├── 🪟 Fundamentos de Windows/  # Bases de Windows (PowerShell + CMD)
-├── 📟 Bash Scripting/          # Scripting en Bash orientado a pentesting
-├── 🖥️ Windows Scripting/       # Scripting en PowerShell y CMD
-└── ⚔️ CPTS/                    # Certificación HTB CPTS (por módulos del path)
+├── .obsidian/                      # Configuración del vault
+├── 1. 🐧 Fundamentos de Linux/     # Bases del sistema operativo Linux
+├── 2. 🪟 Fundamentos de Windows/   # Bases de Windows (PowerShell + CMD)
+├── 3. 📟 Bash Scripting/           # Scripting en Bash orientado a pentesting
+├── 4. 🖥️ Windows Scripting/        # Scripting en PowerShell y CMD
+├── 5. ⚔️ CPTS/                     # Certificación HTB CPTS (por módulos del path)
+└── 6. 🧙‍♂️ CAPE/                    # Certificación HTB CAPE (Active Directory)
 ```
 
 ### Cómo usarlo
@@ -45,7 +47,7 @@ Las notas están pensadas para abrirse con **[Obsidian](https://obsidian.md/)**,
    git clone https://github.com/MrCaste/Apuntes-CPTS_From-Zero-To-Hero.git
    ```
 2. Abre Obsidian → **Open folder as vault** → selecciona la carpeta clonada.
-3. Navega por la carpeta `⚔️ CPTS` o usa el buscador (`Ctrl + Shift + F`) para encontrar comandos y técnicas.
+3. Navega por las carpetas `5. ⚔️ CPTS` / `6. 🧙‍♂️ CAPE` o usa el buscador (`Ctrl + Shift + F`) para encontrar comandos y técnicas.
 
 También puedes leer los archivos `.md` directamente desde GitHub.
 
@@ -90,6 +92,13 @@ Apuntes organizados por módulos del _Penetration Tester Job Role Path_ de Hack 
 #### 📝 Cierre
 - [ ] Documentation & Reporting
 - [ ] Attacking Enterprise Networks
+
+### 🧙‍♂️ CAPE — Certified Active Directory Pentesting Expert
+
+Apuntes centrados en el ataque y la enumeración de **Active Directory**, organizados por módulos (y, dentro de cada uno, por secciones del propio módulo de HTB Academy).
+
+- [ ] **Active Directory** _(Enumeration & Attacks)_ — Initial Enumeration · Sniffing out a Foothold · Hunting for a User · Spray Responsibly · Deeper Down the Rabbit Hole · Kerberoasting · ACLs · Stacking the Deck · Trusts & Forests · Attacking Forests.
+- [x] **Active Directory LDAP** — enumeración "Living off the Land" con herramientas nativas de Windows (`Get-AD*`, `[adsisearcher]`, `dsquery`, `net`, `nltest`) y `nxc` desde Linux. Estructurado 1:1 con las secciones del módulo (Getting Started · Leveraging Search Filters · LDAP Enumeration · Putting it All Together).
 
 ---
 
